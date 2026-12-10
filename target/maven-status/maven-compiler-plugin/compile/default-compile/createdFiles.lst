@@ -1,0 +1,10 @@
+com\example\registration\CourseRegistrationController.class
+com\example\registration\CourseRegistrationController$1.class
+com\example\registration\CourseOffering.class
+com\example\registration\RegistrationStatus.class
+com\example\registration\RegistrationResult.class
+com\example\registration\CourseRegistrationController$CompletedCoursesRequest.class
+com\example\registration\CourseRegistrationController$OfferingState.class
+com\example\registration\CourseRegistrationApplication.class
+com\example\registration\CourseRegistrationConfiguration.class
+com\example\registration\CourseRegistrationService.class

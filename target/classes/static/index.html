@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Course Registration API</title>
+  <style>
+    body {
+      max-width: 720px;
+      margin: 4rem auto;
+      padding: 0 1.25rem;
+      color: #1f2937;
+      font: 16px/1.6 system-ui, sans-serif;
+    }
+
+    h1 { line-height: 1.2; }
+    code {
+      padding: 0.15rem 0.35rem;
+      border-radius: 4px;
+      background: #f3f4f6;
+    }
+
+    li { margin: 0.5rem 0; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Course Registration API</h1>
+    <p>The CS101 course registration service is running.</p>
+    <p>Explore the current offering or use the API endpoints:</p>
+    <ul>
+      <li><a href="/api/course-offerings/CS101/state">View CS101 enrollment state</a></li>
+      <li><code>POST /api/course-offerings/CS101/learners/{learnerId}/completed</code> — set completed courses</li>
+      <li><code>POST /api/course-offerings/CS101/learners/{learnerId}/enroll</code> — enroll or join the waitlist</li>
+      <li><code>DELETE /api/course-offerings/CS101/learners/{learnerId}/enroll</code> — drop enrollment</li>
+    </ul>
+    <p>Enrollment data is stored in memory and resets when the app restarts.</p>
+  </main>
+</body>
+</html>
